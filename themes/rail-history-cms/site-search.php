@@ -9,7 +9,7 @@ include_once("common/header.php");
 </div>
 <?php include_once("common/midbar.php"); ?>
 <h3><?php echo $pageTitle; ?></h3>
-<p>You are currently searching this site via Google: you can also <a href="<?php echo SEARCH_URL_PATH ?>?words=<?php echo $_GET['q']?>">search the Gallery</a>.</p>
+<p>You are currently searching this site via Google: you can also <a href="<?php echo SEARCH_URL_PATH ?>?s=<?php echo $_GET['q']?>">search the Gallery</a>.</p>
 <script>
   (function() {
     var cx = '013092749367948215647:livsqef13p8';
